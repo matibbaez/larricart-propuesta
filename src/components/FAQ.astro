@@ -1,0 +1,147 @@
+---
+// FAQ.astro - Componente de Acordeón Animado
+---
+
+<section id="faq" class="py-24 bg-white font-sans">
+    <div class="max-w-4xl mx-auto px-6 lg:px-8">
+        
+        <div class="text-center mb-16">
+            <span class="text-brand-accent font-bold tracking-widest uppercase text-xs mb-3 block">Preguntas Comunes</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-text font-serif mb-4">
+                Respuestas claras a tus dudas legales
+            </h2>
+        </div>
+
+        <div class="space-y-4" id="faq-container">
+            
+            <div class="faq-item border border-purple-100 rounded-xl shadow-sm bg-brand-bg/60 transition-all duration-300 hover:shadow-lg">
+                <div class="faq-header flex justify-between items-center px-6 py-4 text-lg font-semibold text-brand-text leading-relaxed cursor-pointer" aria-expanded="false" aria-controls="faq-content-1">
+                    ¿La primera consulta tiene costo?
+                    <span class="faq-icon text-brand-accent transition-transform duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </span>
+                </div>
+                <div class="faq-content h-0 overflow-hidden" id="faq-content-1">
+                    <div class="px-6 pb-5 text-sm text-purple-900/80 border-t border-purple-100/80 mt-2">
+                        <p>Sí, la primera consulta tiene un costo fijo, ya que destinamos tiempo a escuchar tu caso en detalle, revisar documentación y brindarte un diagnóstico legal inicial completo y profesional. Este valor se descuenta del total de honorarios si decides avanzar con el caso.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item border border-purple-100 rounded-xl shadow-sm bg-brand-bg/60 transition-all duration-300 hover:shadow-lg">
+                <div class="faq-header flex justify-between items-center px-6 py-4 text-lg font-semibold text-brand-text leading-relaxed cursor-pointer" aria-expanded="false" aria-controls="faq-content-2">
+                    ¿Cuánto tiempo puede demorar un divorcio?
+                    <span class="faq-icon text-brand-accent transition-transform duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </span>
+                </div>
+                <div class="faq-content h-0 overflow-hidden" id="faq-content-2">
+                    <div class="px-6 pb-5 text-sm text-purple-900/80 border-t border-purple-100/80 mt-2">
+                        <p>Depende si es de mutuo acuerdo o contencioso. Los divorcios por acuerdo mutuo son mucho más rápidos y pueden resolverse en pocos meses. Si hay conflicto, la duración puede extenderse dependiendo de la complejidad de la división de bienes y los acuerdos por los hijos. Lo analizamos en la primera consulta.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item border border-purple-100 rounded-xl shadow-sm bg-brand-bg/60 transition-all duration-300 hover:shadow-lg">
+                <div class="faq-header flex justify-between items-center px-6 py-4 text-lg font-semibold text-brand-text leading-relaxed cursor-pointer" aria-expanded="false" aria-controls="faq-content-3">
+                    ¿Mi información personal y mi caso son confidenciales?
+                    <span class="faq-icon text-brand-accent transition-transform duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </span>
+                </div>
+                <div class="faq-content h-0 overflow-hidden" id="faq-content-3">
+                    <div class="px-6 pb-5 text-sm text-purple-900/80 border-t border-purple-100/80 mt-2">
+                        <p>Absolutamente. Rige el secreto profesional. Toda la información y documentación que compartas conmigo está protegida bajo total confidencialidad. Es un pilar fundamental en mi práctica jurídica.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item border border-purple-100 rounded-xl shadow-sm bg-brand-bg/60 transition-all duration-300 hover:shadow-lg">
+                <div class="faq-header flex justify-between items-center px-6 py-4 text-lg font-semibold text-brand-text leading-relaxed cursor-pointer" aria-expanded="false" aria-controls="faq-content-4">
+                    ¿Puedo hacer las consultas de forma 100% online?
+                    <span class="faq-icon text-brand-accent transition-transform duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </span>
+                </div>
+                <div class="faq-content h-0 overflow-hidden" id="faq-content-4">
+                    <div class="px-6 pb-5 text-sm text-purple-900/80 border-t border-purple-100/80 mt-2">
+                        <p>Sí, ofrezco la opción de consultas y asesoramiento online a través de videollamada para tu comodidad, estés donde estés. Solo es necesario encontrarnos de forma presencial para ciertos trámites notariales o judiciales específicos.</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="text-center mt-12">
+            <p class="text-lg text-brand-text font-medium mb-4">¿Tu pregunta no está aquí? Contactame directamente.</p>
+            <a href="https://wa.me/5491100000000" class="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-white transition-all bg-green-500 rounded-lg hover:bg-green-600 shadow-md">
+                Enviar WhatsApp
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<style>
+  .faq-content {
+    transition: height 0.3s ease-in-out, opacity 0.3s ease-in-out; 
+  }
+  .faq-item.open {
+    background-color: white;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+  .faq-item.open .faq-icon {
+    transform: rotate(180deg);
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Usamos querySelectorAll para obtener todos los elementos, que es seguro
+    const headers = document.querySelectorAll('.faq-header');
+
+    headers.forEach(header => {
+      header.addEventListener('click', () => {
+        // Obtenemos el elemento padre principal y lo ASUMIMOS como HTMLElement (para acceder a .classList)
+        const item = header.closest('.faq-item') as HTMLElement | null;
+        
+        // Obtenemos el contenido y lo ASUMIMOS como HTMLElement (para acceder a .style y .scrollHeight)
+        const content = item?.querySelector('.faq-content') as HTMLElement | null;
+
+        // Si el item o el contenido no existen, salimos para evitar errores de null
+        if (!item || !content) return;
+
+        const isOpen = item.classList.contains('open');
+
+        // Cerrar todos los demás acordeones
+        document.querySelectorAll('.faq-item.open').forEach(openItem => {
+          if (openItem !== item) {
+            openItem.classList.remove('open');
+            
+            // Forzamos el tipo antes de usar .style
+            const openContent = openItem.querySelector('.faq-content') as HTMLElement | null;
+            
+            if (openContent) { // Verificamos que no sea null antes de usar .style
+                openContent.style.height = '0';
+            }
+            openItem.querySelector('.faq-header')?.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        // Toggle del acordeón actual
+        if (isOpen) {
+          // Si está abierto, lo cerramos
+          item.classList.remove('open');
+          content.style.height = '0';
+          header.setAttribute('aria-expanded', 'false');
+        } else {
+          // Si está cerrado, lo abrimos
+          item.classList.add('open');
+          // Forzamos el cálculo de la altura del contenido
+          content.style.height = content.scrollHeight + 'px';
+          header.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  });
+</script>

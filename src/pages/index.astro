@@ -1,0 +1,316 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import FAQ from '../components/FAQ.astro';
+// Asumiendo que usas el mismo Navbar.astro (solo tendrías que ajustar los colores dentro del componente o hacerlo dinámico, 
+// pero para esta demo usaré clases directas de Tailwind en el header para que funcione ya mismo)
+---
+
+<Layout title="Dra. Larricart Luciana | Abogada de Familia">
+
+  <Navbar />
+
+  <section id="inicio" class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden bg-brand-bg">
+    
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-primary/20 rounded-full blur-3xl -z-10 translate-x-1/3 -translate-y-1/3"></div>
+    <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-200/30 rounded-full blur-3xl -z-10 -translate-x-1/3 translate-y-1/3"></div>
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <div>
+          <span class="inline-block py-1 px-3 rounded-full bg-purple-100 text-brand-accent text-xs font-bold tracking-wider uppercase mb-6">
+             Derecho de Familia
+          </span>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-brand-text font-serif leading-[1.1] mb-6">
+            Resolución de conflictos con <br>
+            <span class="text-brand-accent italic">visión humana.</span>
+          </h1>
+          <p class="text-lg text-purple-900/70 leading-relaxed mb-8">
+            Entiendo que detrás de cada caso hay una historia y una familia. Brindo asesoramiento jurídico profesional para transitar procesos legales con claridad y contención.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="https://wa.me/5491100000000" class="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-white transition-all bg-brand-accent rounded-xl hover:bg-brand-accentDark shadow-lg shadow-purple-500/20 hover:-translate-y-1">
+              Agendar Consulta
+            </a>
+            <a href="#servicios" class="inline-flex items-center justify-center px-8 py-3.5 text-base font-semibold text-brand-text transition-all bg-white border border-purple-200 rounded-xl hover:bg-purple-50">
+              Ver Servicios
+            </a>
+          </div>
+        </div>
+
+        <div class="relative">
+            <div class="absolute inset-0 border-2 border-brand-primary rounded-[2rem] transform translate-x-4 translate-y-4 -z-10"></div>
+            
+            <img 
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1888&auto=format&fit=crop" 
+              alt="Dra. Larricart Luciana Abogada" 
+              class="rounded-[2rem] shadow-xl object-cover w-full h-[450px] lg:h-[550px] bg-purple-100"
+            />
+            
+            <div class="absolute bottom-6 -left-4 bg-white p-4 rounded-xl shadow-lg border border-purple-100 flex items-center gap-3 animate-in fade-in slide-in-from-bottom-4 duration-1000">
+                <div class="w-10 h-10 bg-brand-soft rounded-full flex items-center justify-center text-brand-accent">
+                    ⚖️
+                </div>
+                <div>
+                    <p class="text-sm font-bold text-brand-text">Asesoramiento</p>
+                    <p class="text-xs text-purple-500">Profesional y Cercano</p>
+                </div>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="py-24 bg-white font-sans">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-brand-accent font-bold tracking-widest uppercase text-xs mb-3 block">Nuestras Áreas de Enfoque</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-text font-serif mb-4">Especialista en Derecho de Familia</h2>
+            <p class="text-purple-900/60 text-lg">
+                Acompañamiento legal en los momentos que más importan. Soluciones pensadas para proteger tus derechos y los de tus seres queridos.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group p-8 rounded-2xl bg-brand-soft border border-purple-100 hover:border-brand-primary transition-all hover:shadow-lg hover:-translate-y-1">
+                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-2xl mb-4 shadow-sm group-hover:scale-110 transition-transform text-brand-accent">
+                    🤝
+                </div>
+                <h3 class="text-xl font-bold text-brand-text mb-2 font-serif">Divorcios y Acuerdos</h3>
+                <p class="text-sm text-purple-900/70">Asesoramiento en divorcios de mutuo acuerdo o contradictorios. División de bienes y compensación económica justa.</p>
+                <a href="https://wa.me/5491100000000" class="mt-4 inline-flex items-center text-sm font-semibold text-brand-accent hover:text-brand-accent-dark transition-colors">
+                    Consultar →
+                </a>
+            </div>
+
+            <div class="group p-8 rounded-2xl bg-brand-soft border border-purple-100 hover:border-brand-primary transition-all hover:shadow-lg hover:-translate-y-1">
+                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-2xl mb-4 shadow-sm group-hover:scale-110 transition-transform text-brand-accent">
+                    👶
+                </div>
+                <h3 class="text-xl font-bold text-brand-text mb-2 font-serif">Cuota Alimentaria y Cuidado</h3>
+                <p class="text-sm text-purple-900/70">Gestión de cuotas alimentarias, regímenes de comunicación y cuidado personal. Priorizando el bienestar de los hijos.</p>
+                <a href="https://wa.me/5491100000000" class="mt-4 inline-flex items-center text-sm font-semibold text-brand-accent hover:text-brand-accent-dark transition-colors">
+                    Consultar →
+                </a>
+            </div>
+
+            <div class="group p-8 rounded-2xl bg-brand-soft border border-purple-100 hover:border-brand-primary transition-all hover:shadow-lg hover:-translate-y-1">
+                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center text-2xl mb-4 shadow-sm group-hover:scale-110 transition-transform text-brand-accent">
+                    🏡
+                </div>
+                <h3 class="text-xl font-bold text-brand-text mb-2 font-serif">Sucesiones y Herencias</h3>
+                <p class="text-sm text-purple-900/70">Asesoramiento integral y rápido para trámites sucesorios, garantizando la tranquilidad de la familia.</p>
+                <a href="https://wa.me/5491100000000" class="mt-4 inline-flex items-center text-sm font-semibold text-brand-accent hover:text-brand-accent-dark transition-colors">
+                    Consultar →
+                </a>
+            </div>
+        </div>
+      </div>
+  </section>
+
+  <section id="perfil" class="py-20 bg-brand-soft/30 border-y border-purple-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <span class="text-brand-accent font-bold tracking-widest uppercase text-xs mb-2 block">Sobre Mí</span>
+                <h2 class="text-3xl font-bold text-brand-text font-serif mb-6">Compromiso y Actualización Constante</h2>
+                <div class="space-y-4 text-purple-900/80 leading-relaxed">
+                    <p>
+                        Como abogada matriculada, mi objetivo es brindar un servicio jurídico que combine la <strong>rigurosidad técnica</strong> con la <strong>calidad humana</strong>.
+                    </p>
+                    <p>
+                        El Derecho de Familia es dinámico y requiere profesionales actualizados. Me dedico a estudiar cada caso en profundidad para ofrecer soluciones modernas y efectivas, alejadas de la burocracia tradicional.
+                    </p>
+                </div>
+                
+                <div class="mt-8 flex gap-6">
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-brand-accent"></span>
+                        <span class="text-sm font-medium text-brand-text">Matrícula Activa</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-brand-accent"></span>
+                        <span class="text-sm font-medium text-brand-text">Atención Personalizada</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <div class="bg-white p-8 rounded-3xl shadow-xl border border-purple-100 w-full max-w-sm text-center">
+                    <div class="w-16 h-16 bg-brand-bg rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+                        📱
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-text mb-2">Consulta Online</h3>
+                    <p class="text-sm text-purple-900/60 mb-6">
+                        La forma más rápida de resolver tus dudas. Escribime y coordinamos.
+                    </p>
+                    <a href="https://wa.me/5491100000000" class="block w-full py-3 px-4 bg-green-500 hover:bg-green-600 text-white rounded-xl font-semibold transition-colors flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.696c1.029.575 1.997.892 3.129.89l.004-.001c3.181 0 5.768-2.587 5.768-5.766.001-3.18-2.585-5.767-5.764-5.767H12.03zm-7.662 3.743c-.225-.262-.482-.544-.755-.845l-.463-.513c-.347-.384-.693-.769-1.04-1.154-.347-.384-.693-.769-1.04-1.154-.347-.384-.693-.769-1.04-1.154L.014 2.876c-.053-.058-.094-.127-.123-.202-.029-.074-.044-.153-.044-.232 0-.317.257-.574.574-.574.079 0 .158.015.232.044.075.029.144.07.202.123l1.966 1.772c.385.347.77.693 1.154 1.04.385.347.77.693 1.154 1.04.385.347.77.693 1.154 1.04.263.237.526.474.789.711.263.237.526.474.789.711l1.772 1.966c.112.124.112.316-.001.44z"/></svg>
+                        Enviar WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <FAQ />
+
+  <section id="agenda" class="py-24 bg-brand-soft/30 font-sans">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-brand-accent font-bold tracking-widest uppercase text-xs mb-3 block">Da el Primer Paso</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-text font-serif mb-4">
+                Conversemos sobre tu caso
+            </h2>
+            <p class="text-lg text-purple-900/70">
+                Contactame por tu medio preferido. Mi compromiso es brindarte un asesoramiento personalizado y con la dedicación que mereces.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            
+            <div class="lg:col-span-1 space-y-10">
+                
+                <div class="bg-brand-soft p-6 rounded-xl border border-purple-100 shadow-sm">
+                    <h3 class="font-bold text-brand-text mb-2 flex items-center gap-2">
+                        <span class="text-green-500 text-2xl">📱</span>
+                        WhatsApp (Respuesta Rápida)
+                    </h3>
+                    <p class="text-sm text-purple-900/70 mb-4">
+                        La vía más ágil. Escribinos con tu consulta y coordinamos tu turno.
+                    </p>
+                    <a href="https://wa.me/5491100000000" target="_blank" class="text-brand-accent font-semibold hover:underline transition-colors flex items-center">
+                        Enviar un mensaje ahora →
+                    </a>
+                </div>
+
+                <div class="bg-brand-soft p-6 rounded-xl border border-purple-100 shadow-sm">
+                    <h3 class="font-bold text-brand-text mb-2 flex items-center gap-2">
+                        <span class="text-brand-accent text-2xl">✉️</span>
+                        Contacto por Email
+                    </h3>
+                    <p class="text-sm text-purple-900/70 mb-4">
+                        Para consultas detalladas o envío de documentación.
+                    </p>
+                    <a href="mailto:contacto@larricartabogada.com.ar" class="text-brand-accent font-semibold hover:underline transition-colors flex items-center">
+                        contacto@larricartabogada.com.ar
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-1 space-y-10">
+                <div class="bg-brand-soft p-6 rounded-xl border border-purple-100 shadow-sm">
+                    <h3 class="font-bold text-brand-text mb-2 flex items-center gap-2">
+                        <span class="text-brand-accent text-2xl">📍</span>
+                        Atención Presencial
+                    </h3>
+                    <ul class="text-sm text-purple-900/70 space-y-2 mt-4">
+                        <li>— Ciudad Autónoma de Buenos Aires (CABA)</li>
+                        <li>— Consulta en zona Norte GBA</li>
+                    </ul>
+                    <p class="text-xs text-purple-500 mt-4">Solo con cita previa agendada.</p>
+                </div>
+                
+                <div class="bg-brand-soft p-6 rounded-xl border border-purple-100 shadow-sm">
+                    <h3 class="font-bold text-brand-text mb-2 flex items-center gap-2">
+                        <span class="text-brand-accent text-2xl">⏰</span>
+                        Horarios
+                    </h3>
+                    <p class="text-sm text-purple-900/70 mt-2">
+                        Lunes a Viernes: 9:00 a 17:00 hs.
+                    </p>
+                    <p class="text-xs text-purple-500 mt-2">
+                        Atención online extendida para urgencias.
+                    </p>
+                </div>
+            </div>
+
+            <div class="lg:col-span-1">
+                <div class="sticky top-24 p-8 rounded-3xl bg-brand-accent text-white shadow-2xl shadow-purple-500/50">
+                    <p class="text-2xl font-serif font-bold mb-4">Tu caso requiere atención urgente.</p>
+                    <p class="text-sm mb-6">
+                        No pierdas tiempo. Inicia el proceso de consulta hoy mismo. Te brindamos la estrategia que necesitas con la máxima confidencialidad.
+                    </p>
+                    
+                    <a href="https://wa.me/5491100000000" target="_blank" class="w-full py-4 px-4 bg-white text-brand-accent font-bold rounded-xl shadow-lg hover:bg-purple-100 transition-all block text-center">
+                        Agendar Mi Consulta Ahora
+                    </a>
+
+                    <p class="text-xs text-white/70 mt-4">Respuesta asegurada dentro de las 24 horas.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+  <footer id="footer" class="bg-brand-text text-purple-200 font-sans py-16">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+            
+            <div class="lg:col-span-1">
+                <p class="text-2xl font-bold text-white font-serif mb-4">Dra. Larricart</p>
+                <p class="text-sm text-purple-300 leading-relaxed mb-6">
+                    Asesoramiento especializado en Derecho de Familia con visión humana. Su aliada para la resolución de conflictos.
+                </p>
+                
+                <div class="flex gap-4">
+                    <a href="https://www.instagram.com/TU_PERFIL" target="_blank" class="text-purple-300 hover:text-brand-primary transition-colors">
+                        <span class="sr-only">Instagram</span>
+                        <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Servicios</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#servicios" class="hover:text-brand-primary transition-colors">Derecho de Familia</a></li>
+                    <li><a href="#servicios" class="hover:text-brand-primary transition-colors">Cuota Alimentaria</a></li>
+                    <li><a href="#servicios" class="hover:text-brand-primary transition-colors">Divorcios</a></li>
+                    <li><a href="#perfil" class="hover:text-brand-primary transition-colors">Acerca de la Dra.</a></li>
+                </ul>
+            </div>
+
+            <div class="lg:col-span-2">
+                <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Contacto Directo</h3>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-center gap-3">
+                        <svg class="h-6 w-6 text-green-400 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.592 2.654-.696c1.029.575 1.997.892 3.129.89l.004-.001c3.181 0 5.768-2.587 5.768-5.766.001-3.18-2.585-5.767-5.764-5.767H12.03zm-7.662 3.743c-.225-.262-.482-.544-.755-.845l-.463-.513c-.347-.384-.693-.769-1.04-1.154-.347-.384-.693-.769-1.04-1.154-.347-.384-.693-.769-1.04-1.154L.014 2.876c-.053-.058-.094-.127-.123-.202-.029-.074-.044-.153-.044-.232 0-.317.257-.574.574-.574.079 0 .158.015.232.044.075.029.144.07.202.123l1.966 1.772c.385.347.77.693 1.154 1.04.385.347.77.693 1.154 1.04.385.347.77.693 1.154 1.04.263.237.526.474.789.711.263.237.526.474.789.711l1.772 1.966c.112.124.112.316-.001.44z"/></svg>
+                        <a href="https://wa.me/5491100000000" class="hover:text-white transition-colors font-semibold text-lg text-white">¡Contactá por WhatsApp!</a>
+                    </li>
+                    
+                    <li class="flex items-center gap-3">
+                        <svg class="h-5 w-5 text-purple-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                        <a href="mailto:contacto@larricartabogada.com.ar" class="hover:text-white transition-colors">contacto@larricartabogada.com.ar</a>
+                    </li>
+
+                    <li class="flex items-start gap-3">
+                        <svg class="h-5 w-5 text-purple-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        <span>Atención Online y Presencial (Bs. As.)</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-purple-800 pt-8 mt-10 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <p class="text-xs text-purple-400 text-center md:text-left">
+                <a href="#" class="hover:text-white transition-colors">Términos y Condiciones</a> | 
+                <a href="#" class="hover:text-white transition-colors">Política de Privacidad</a> | 
+                Este sitio es meramente informativo y no constituye asesoramiento legal vinculante.
+            </p>
+            
+            <p class="text-xs text-purple-500 flex items-center gap-1">
+                © 2025 Estudio Jurídico | Diseño por <a href="#" class="hover:text-brand-primary transition-colors font-medium">VisionPath</a>
+            </p>
+        </div>
+      </div>
+  </footer>
+
+</Layout>
